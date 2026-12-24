@@ -1,0 +1,9 @@
+# Custom RAG Pipeline Dependencies (Install in Stage 3 & Stage 4)
+# Note: No LangChain or LlamaIndex used — built directly on core libraries.
+# Check Python version wheel availability (Python 3.11-3.13 recommended for PyTorch/FAISS).
+
+sentence-transformers>=3.3.0
+faiss-cpu>=1.9.0
+google-genai>=1.0.0
+pypdf>=5.1.0
+numpy>=1.26.0
